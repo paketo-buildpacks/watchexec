@@ -19,44 +19,6 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:35ea667cbe4bc96c23ba2a1f46c94c46bc385b67165e3bf621c0e7e4959aa99b"
-    cpe = "cpe:2.3:a:watchexec:watchexec:2.8.0:*:*:*:*:*:*:*"
-    id = "watchexec"
-    name = "Watchexec"
-    os = "linux"
-    purl = "pkg:generic/watchexec@2.8.0?arch=amd64&checksum=35ea667cbe4bc96c23ba2a1f46c94c46bc385b67165e3bf621c0e7e4959aa99b&download_url=https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz"
-    sha256 = "35ea667cbe4bc96c23ba2a1f46c94c46bc385b67165e3bf621c0e7e4959aa99b"
-    source = "https://github.com/watchexec/watchexec/archive/refs/tags/v2.8.0.tar.gz"
-    source-checksum = "sha256:861496cd1e7d8546f770551893077e9b898fef1a6623d5e2207cf28c932e7738"
-    stacks = ["*"]
-    uri = "https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-x86_64-unknown-linux-musl.tar.xz"
-    version = "2.8.0"
-
-    [[metadata.dependencies.licenses]]
-      type = "Apache-2.0"
-      uri = "https://github.com/watchexec/watchexec/blob/main/LICENSE"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:3961878b21e3c1729279322f4007dd5bbf0032110fbcb5e7b983946a9ceb3bf6"
-    cpe = "cpe:2.3:a:watchexec:watchexec:2.8.0:*:*:*:*:*:*:*"
-    id = "watchexec"
-    name = "Watchexec"
-    os = "linux"
-    purl = "pkg:generic/watchexec@2.8.0?arch=arm64&checksum=3961878b21e3c1729279322f4007dd5bbf0032110fbcb5e7b983946a9ceb3bf6&download_url=https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-aarch64-unknown-linux-musl.tar.xz"
-    sha256 = "3961878b21e3c1729279322f4007dd5bbf0032110fbcb5e7b983946a9ceb3bf6"
-    source = "https://github.com/watchexec/watchexec/archive/refs/tags/v2.8.0.tar.gz"
-    source-checksum = "sha256:861496cd1e7d8546f770551893077e9b898fef1a6623d5e2207cf28c932e7738"
-    stacks = ["*"]
-    uri = "https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-aarch64-unknown-linux-musl.tar.xz"
-    version = "2.8.0"
-
-    [[metadata.dependencies.licenses]]
-      type = "Apache-2.0"
-      uri = "https://github.com/watchexec/watchexec/blob/main/LICENSE"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
     checksum = "sha256:6f453d071770f175eae3114a43003b7d339831a72c14cfc35c05a149f07655c3"
     cpe = "cpe:2.3:a:watchexec:watchexec:2.9.1:*:*:*:*:*:*:*"
     id = "watchexec"
@@ -88,6 +50,44 @@ api = "0.7"
     stacks = ["*"]
     uri = "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz"
     version = "2.9.1"
+
+    [[metadata.dependencies.licenses]]
+      type = "Apache-2.0"
+      uri = "https://github.com/watchexec/watchexec/blob/main/LICENSE"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:95e205632a14ba97ed60b5de5079c1ff7234d902c5da8e9e64455d08b7490764"
+    cpe = "cpe:2.3:a:watchexec:watchexec:2.10.0:*:*:*:*:*:*:*"
+    id = "watchexec"
+    name = "Watchexec"
+    os = "linux"
+    purl = "pkg:generic/watchexec@2.10.0?arch=amd64&checksum=95e205632a14ba97ed60b5de5079c1ff7234d902c5da8e9e64455d08b7490764&download_url=https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz"
+    sha256 = "95e205632a14ba97ed60b5de5079c1ff7234d902c5da8e9e64455d08b7490764"
+    source = "https://github.com/watchexec/watchexec/archive/refs/tags/v2.10.0.tar.gz"
+    source-checksum = "sha256:ec634f5d8958e6fbe7010c8ff132a61373840f516bdcf742176cd81577218c51"
+    stacks = ["*"]
+    uri = "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-x86_64-unknown-linux-musl.tar.xz"
+    version = "2.10.0"
+
+    [[metadata.dependencies.licenses]]
+      type = "Apache-2.0"
+      uri = "https://github.com/watchexec/watchexec/blob/main/LICENSE"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:ccf74e143802bb4a173d2c2a0b47e8ea1acea6759639c7f76c0fd0424099b0f7"
+    cpe = "cpe:2.3:a:watchexec:watchexec:2.10.0:*:*:*:*:*:*:*"
+    id = "watchexec"
+    name = "Watchexec"
+    os = "linux"
+    purl = "pkg:generic/watchexec@2.10.0?arch=arm64&checksum=ccf74e143802bb4a173d2c2a0b47e8ea1acea6759639c7f76c0fd0424099b0f7&download_url=https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz"
+    sha256 = "ccf74e143802bb4a173d2c2a0b47e8ea1acea6759639c7f76c0fd0424099b0f7"
+    source = "https://github.com/watchexec/watchexec/archive/refs/tags/v2.10.0.tar.gz"
+    source-checksum = "sha256:ec634f5d8958e6fbe7010c8ff132a61373840f516bdcf742176cd81577218c51"
+    stacks = ["*"]
+    uri = "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz"
+    version = "2.10.0"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
